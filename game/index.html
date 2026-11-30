@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Ember Clash — Two-Player Fighting Game</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+  html, body {
+    margin: 0; padding: 0; height: 100%;
+    background: #14101c;
+    display: flex; align-items: center; justify-content: center;
+    font-family: "Segoe UI", "Helvetica Neue", Arial, sans-serif;
+  }
+  #wrap { position: relative; width: min(96vw, 960px); }
+  canvas {
+    display: block; width: 100%; height: auto;
+    background: #1c1426;
+    border-radius: 6px;
+    box-shadow: 0 0 0 2px #3a2a4d, 0 18px 50px rgba(0, 0, 0, 0.6);
+    image-rendering: auto;
+  }
+  #hint {
+    margin-top: 10px; text-align: center; color: #b9a8d0;
+    font-size: 13px; letter-spacing: 0.02em; line-height: 1.5;
+  }
+  #hint b { color: #ffd166; }
+</style>
+</head>
+<body>
+  <div id="wrap">
+    <canvas id="game" width="960" height="540"></canvas>
+    <div id="hint">
+      <b>P1 (Kaze):</b> A/D move &middot; W jump &middot; S block &middot; F punch &middot; G kick &middot; H ember slash &nbsp;|&nbsp;
+      <b>P2 (Rook):</b> &larr;/&rarr; move &middot; &uarr; jump &middot; &darr; block &middot; J punch &middot; K kick &middot; L ember blast<br>
+      Enter: start &middot; R: rematch &middot; M: mute &middot; First to win 2 rounds takes the match.
+    </div>
+  </div>
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
